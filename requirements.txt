@@ -1,0 +1,7 @@
+# ── Core dependencies ──────────────────────────────────────────────────────
+xxhash>=3.4.1          # xxHash64: ~10 GB/s deterministic 64-bit hashing
+duckdb>=0.10.3         # Out-of-core disk-backed KV store + SQL engine
+psutil>=5.9.8          # Real-time RSS memory monitoring for spill decisions
+
+# ── Optional (install for faster CSV parsing on very wide schemas) ──────────
+# polars>=0.20.0       # Rust-backed Arrow streaming (alternative chunk reader)
